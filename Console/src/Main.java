@@ -14,5 +14,6 @@ void main() {
 
     CollectionsPractice.run();
     HashMapEqualityLab.run();
+    StringsMemoryPractice.run();
 
 }
